@@ -1291,15 +1291,15 @@ Author: anazerka
 Name: SoundWave
 
 Package: com.vlesscore.app
-Version: 0.6.5-1
+Version: 0.6.6-1
 Architecture: iphoneos-arm
 Maintainer: notfence
 Depends: firmware (>= 5.0)
 Filename: debs/com.vlesscore.app_iphoneos-arm.deb
-Size: 12015616
-MD5sum: b378acf6f7254b928c895fb9abaeed28
-SHA1: 565eec37423f9379c0969dcad9a5e8691867df7a
-SHA256: 2788f71d38b2fab54f1150227e54769e42df4351eb96fa42da320441a4742f0d
+Size: 12052400
+MD5sum: 6268eb47763230279bb1acec1c078b2d
+SHA1: 8c80c766052c81172331af4d4a3d641f2b42e4ea
+SHA256: aa47a2914ed3630590ac21e2014c26120e0e25951fe6a59dbe594528872b62ab
 Section: Networking
 Priority: optional
 Description: TCP proxy app for VLESS, Trojan, VMess, Shadowsocks and SOCKS5

@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: archive tweaks
-Date: Thu, 26 Nov 2026 13:23:15 +0000
+Date: Fri, 27 Nov 2026 13:20:58 +0000
 MD5Sum:
- 698eda20b32621c8488743167c4f5da6            74577 Packages
- d424fb00216c55fe5208fd50b43c02ae            19689 Packages.gz
- a7fbf046e6665a0cbf684372cd78da65            18052 Packages.bz2
+ 9dbc7b1be6942741943e61756557e461            74573 Packages
+ 0af249fccc35ed0f5d5a9b1c9ac9803f            19690 Packages.gz
+ d6bf7a55c7fcd00e9ff9bf48f9fa0e65            18057 Packages.bz2
 SHA1:
- 115bc575bafae881e81db0605d303a9b37db8e13            74577 Packages
- b2b0a9669025c0bf60df52d1560b9c83b9ebf9f8            19689 Packages.gz
- e546b8cb7ca940aac9799fed6f5e5dca6ac7b57f            18052 Packages.bz2
+ d2db4e04bb5cee14da060ef36445e0870e5348f8            74573 Packages
+ 64e5ee243c71617d35b20b7e767585e9fb87455d            19690 Packages.gz
+ 18303d931e63c48b0404e35e01ed0a0fcac930d9            18057 Packages.bz2
 SHA256:
- 23cab853498f209fc78c496707d363a10efad531ab273b4ef41f0fcda094c2a6            74577 Packages
- fdf0e3034be38263bbf967055c7279bca608950c94a02f1dedb9f04730ba297c            19689 Packages.gz
- 1e313dae500568b6d305872227bfe655a761af20121c73089f34b624c4b1b977            18052 Packages.bz2
+ 793683ee98ba862a5955e6972bb3d5a2f3217826b20780a9cc9af1f708302428            74573 Packages
+ 2140921ccafb1524c052244827454808e5f3b5de103c126e9fe3aa9b07819b7b            19690 Packages.gz
+ 658b518be359fd410f8ff6d7c08b48c3dc188cc6d68fcd37c668061d5124ebbb            18057 Packages.bz2

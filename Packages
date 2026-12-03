@@ -959,16 +959,16 @@ Author: 鸡精人
 Name: MCPEFix
 
 Package: com.koutsie.witch
-Version: 1.1.378
+Version: 1.1.378+1
 Architecture: iphoneos-arm
 Maintainer: koutsie <thesauna@ik.me>
 Installed-Size: 2987
-Depends: firmware (>= 5.0), firmware (<= 10.3.3)
-Filename: debs/com.koutsie.witch_1.1.378_iphoneos-arm.deb
-Size: 1363326
-MD5sum: 5c840b5b9e8c00ada9eeabbc552f05ec
-SHA1: 2b1625397a2c2756b2f07f29d52bc629392bf8ef
-SHA256: 3b3f04ac5f5589e2b1ee1ce9862c7eff2b4d05d3eb0f575cc6608f901cbe4ec5
+Depends: firmware (>= 5.0), firmware (<= 10.3.4)
+Filename: debs/com.koutsie.witch_1.1.378+1_iphoneos-arm.deb
+Size: 1363142
+MD5sum: 270c7be49a1b9f4bf22c9cf5f95ea78b
+SHA1: 4cae8627a5d82668621714e08200aff96253a64c
+SHA256: 65a8a3e543e589486ff6d8bab212438ef195093e72ab30dffe0521486ec1299c
 Section: Applications
 Homepage: https://repo.k0.tel/
 Description: Twitch client for iOS 5 to 10.
